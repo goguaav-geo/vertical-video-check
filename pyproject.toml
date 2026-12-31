@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vertical-video-check"
+version = "0.1.0"
+description = "Check vertical video exports and create safe-zone guides."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+[project.scripts]
+vertical-video-check = "vertical_video_check:main"
+
+[tool.setuptools]
+py-modules = ["vertical_video_check"]
